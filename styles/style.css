@@ -1,0 +1,23 @@
+body {
+    background-image: image("../assets/images/img_airport.webp");
+    background-color: azure;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    
+    font-style: italic;
+    font-weight: bolder;
+    font-size: larger;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+hr {
+    margin: 0;
+}
+
+.card {
+    position: absolute;
+}
